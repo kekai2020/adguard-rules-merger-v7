@@ -120,18 +120,5 @@
       "CHN: anti-AD"
     ],
     "conflict_type": "exact"
-  },
-  {
-    "domain": "mailspike.net",
-    "blocked_rule": "||mailspike.net^",
-    "blocked_category": "malware",
-    "blocked_sources": [
-      "HaGeZi's Threat Intelligence Feeds"
-    ],
-    "whitelist_rule": "@@||mailspike.net^",
-    "whitelist_sources": [
-      "HaGeZi's DNS Rebind Protection"
-    ],
-    "conflict_type": "exact"
   }
 ]
