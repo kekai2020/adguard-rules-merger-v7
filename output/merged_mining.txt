@@ -1,7 +1,7 @@
 ! Title: Merged mining filter (V7)
 ! Category: mining
-! Version: 6eab42615f41-mining
-! Rules: 153
+! Version: 0b76c831dee2-mining
+! Rules: 156
 !
 ||1q2w3.fun^
 ||aeros01.tk^
@@ -42,6 +42,7 @@
 ||coinimp.net^
 ||coinminingonline.com^
 ||coinpirate.cf^
+||coinpot.co^
 ||cryptobara.com^
 ||dark-utilities.me^
 ||dark-utilities.pw^
@@ -130,7 +131,9 @@
 ||renhertfo.com^
 ||roastedvolt.net^
 ||scaleway.ovh^
+||serie-vostfr.com^
 ||service4refresh.info^
+||statdynamic.com^
 ||staticsfs.host^
 ||statistic.date^
 ||stonecalcom.com^
