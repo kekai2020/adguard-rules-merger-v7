@@ -1,6 +1,6 @@
 ! Title: Merged mining filter (V7)
 ! Category: mining
-! Version: 0b76c831dee2-mining
+! Version: a1f16648d97c-mining
 ! Rules: 156
 !
 ||1q2w3.fun^
