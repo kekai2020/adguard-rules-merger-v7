@@ -1,7 +1,7 @@
 ! Title: Merged mining filter (V7)
 ! Category: mining
-! Version: 362397f44f98-mining
-! Rules: 212
+! Version: ee4ac3010293-mining
+! Rules: 213
 !
 ||1q2w3.fun^
 ||adless.io^
@@ -39,6 +39,7 @@
 ||bmnr.pw^
 ||bmst.pw^
 ||brominer.com^
+||browsermine.com^
 ||cashbeet.com^
 ||cfcdist.loan^
 ||clgserv.pro^

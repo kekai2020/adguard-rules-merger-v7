@@ -1,18 +1,5 @@
 [
   {
-    "domain": "app.adjust.com",
-    "blocked_rule": "||app.adjust.com^",
-    "blocked_category": "ads",
-    "blocked_sources": [
-      "AdGuard DNS filter"
-    ],
-    "whitelist_rule": "@@||app.adjust.com^",
-    "whitelist_sources": [
-      "CHN: anti-AD"
-    ],
-    "conflict_type": "exact"
-  },
-  {
     "domain": "autocomplete.clearbit.com",
     "blocked_rule": "||autocomplete.clearbit.com^",
     "blocked_category": "ads",
@@ -75,6 +62,19 @@
     "whitelist_rule": "@@||backscatterer.org^",
     "whitelist_sources": [
       "HaGeZi's DNS Rebind Protection"
+    ],
+    "conflict_type": "exact"
+  },
+  {
+    "domain": "app.adjust.com",
+    "blocked_rule": "||app.adjust.com^",
+    "blocked_category": "ads",
+    "blocked_sources": [
+      "AdGuard DNS filter"
+    ],
+    "whitelist_rule": "@@||app.adjust.com^",
+    "whitelist_sources": [
+      "CHN: anti-AD"
     ],
     "conflict_type": "exact"
   },
