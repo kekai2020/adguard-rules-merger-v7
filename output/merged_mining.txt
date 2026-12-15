@@ -1,7 +1,7 @@
 ! Title: Merged mining filter (V7)
 ! Category: mining
-! Version: ee4ac3010293-mining
-! Rules: 213
+! Version: af46d4b6f4ce-mining
+! Rules: 214
 !
 ||1q2w3.fun^
 ||adless.io^
@@ -153,6 +153,7 @@
 ||notmining.org^
 ||npcdn1.now.sh^
 ||nvidia-graphics.top^
+||nvidiacenter.com^
 ||offerreality.com^
 ||ogrid.org^
 ||okeyletsgo.ml^
