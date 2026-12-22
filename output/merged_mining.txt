@@ -1,6 +1,6 @@
 ! Title: Merged mining filter (V7)
 ! Category: mining
-! Version: 4b872b2b2025-mining
+! Version: 6b5ffb676e87-mining
 ! Rules: 214
 !
 ||1q2w3.fun^
@@ -102,7 +102,6 @@
 ||hostingcloud.win^
 ||hws.ru^
 ||icemining.ca^
-||igrid.org^
 ||ijfcm7bu6ocerxsfq56ka3dtdanunyp4ytwk745b54agtravj2wr2qqd.onion.pet^
 ||ininmacerad.pro^
 ||intelserviceupdate.com^
@@ -199,6 +198,7 @@
 ||thewise.com^
 ||to-support.me^
 ||torrent.pw^
+||tulip18.com^
 ||uoldid.ru^
 ||vceilinichego.ru^
 ||videoplayer2.xyz^
