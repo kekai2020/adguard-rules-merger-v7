@@ -1,7 +1,7 @@
 ! Title: Merged mining filter (V7)
 ! Category: mining
-! Version: 6b5ffb676e87-mining
-! Rules: 214
+! Version: 9c676113278d-mining
+! Rules: 213
 !
 ||1q2w3.fun^
 ||adless.io^
@@ -198,7 +198,6 @@
 ||thewise.com^
 ||to-support.me^
 ||torrent.pw^
-||tulip18.com^
 ||uoldid.ru^
 ||vceilinichego.ru^
 ||videoplayer2.xyz^

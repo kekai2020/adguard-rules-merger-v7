@@ -2,28 +2,28 @@
   {
     "name": "HaGeZi's Threat Intelligence Feeds",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_44.txt",
-    "raw_rules": 881293,
-    "unique_rules": 769799,
-    "shared_rules": 110501,
-    "effective_rules": 880300,
+    "raw_rules": 878317,
+    "unique_rules": 767224,
+    "shared_rules": 110131,
+    "effective_rules": 877355,
     "coverage_rate": 99.9,
     "unique_rate": 87.4,
     "rule_categories": {
-      "malware": 880300
+      "malware": 877355
     }
   },
   {
     "name": "HaGeZi's Gambling Blocklist",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_47.txt",
-    "raw_rules": 733107,
-    "unique_rules": 718334,
-    "shared_rules": 14761,
-    "effective_rules": 733095,
+    "raw_rules": 732846,
+    "unique_rules": 718151,
+    "shared_rules": 14683,
+    "effective_rules": 732834,
     "coverage_rate": 100.0,
     "unique_rate": 98.0,
     "rule_categories": {
-      "other": 718334,
-      "malware": 13796,
+      "other": 718151,
+      "malware": 13718,
       "ads": 963,
       "phishing": 2
     }
@@ -31,47 +31,47 @@
   {
     "name": "HaGeZi's Ultimate Blocklist",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_49.txt",
-    "raw_rules": 294038,
-    "unique_rules": 150434,
-    "shared_rules": 140845,
-    "effective_rules": 291279,
+    "raw_rules": 293693,
+    "unique_rules": 150315,
+    "shared_rules": 140621,
+    "effective_rules": 290936,
     "coverage_rate": 99.1,
-    "unique_rate": 51.6,
+    "unique_rate": 51.7,
     "rule_categories": {
-      "ads": 247720,
-      "malware": 41555,
-      "phishing": 1534,
+      "ads": 247666,
+      "malware": 41332,
+      "phishing": 1469,
       "tracking": 389,
-      "mining": 81
+      "mining": 80
     }
   },
   {
     "name": "Phishing Army",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_18.txt",
-    "raw_rules": 149305,
-    "unique_rules": 56561,
-    "shared_rules": 67256,
-    "effective_rules": 123817,
-    "coverage_rate": 82.9,
-    "unique_rate": 45.7,
+    "raw_rules": 148905,
+    "unique_rules": 56574,
+    "shared_rules": 67042,
+    "effective_rules": 123616,
+    "coverage_rate": 83.0,
+    "unique_rate": 45.8,
     "rule_categories": {
-      "phishing": 65049,
-      "malware": 58768
+      "phishing": 65060,
+      "malware": 58556
     }
   },
   {
     "name": "CHN: AdRules DNS List",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt",
-    "raw_rules": 229574,
-    "unique_rules": 10750,
-    "shared_rules": 214708,
-    "effective_rules": 225458,
+    "raw_rules": 230039,
+    "unique_rules": 10770,
+    "shared_rules": 215149,
+    "effective_rules": 225919,
     "coverage_rate": 98.2,
     "unique_rate": 4.8,
     "rule_categories": {
-      "ads": 219546,
-      "malware": 5612,
-      "phishing": 129,
+      "ads": 219996,
+      "malware": 5624,
+      "phishing": 128,
       "tracking": 116,
       "mining": 55
     }
@@ -79,16 +79,16 @@
   {
     "name": "CHN: anti-AD",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_21.txt",
-    "raw_rules": 103012,
-    "unique_rules": 7551,
-    "shared_rules": 94717,
-    "effective_rules": 102268,
+    "raw_rules": 103989,
+    "unique_rules": 7547,
+    "shared_rules": 95704,
+    "effective_rules": 103251,
     "coverage_rate": 99.3,
-    "unique_rate": 7.4,
+    "unique_rate": 7.3,
     "rule_categories": {
-      "ads": 98109,
-      "malware": 3875,
-      "mining": 204,
+      "ads": 99027,
+      "malware": 3941,
+      "mining": 203,
       "phishing": 11,
       "tracking": 69
     }
@@ -96,32 +96,32 @@
   {
     "name": "AdGuard DNS filter",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
-    "raw_rules": 207852,
-    "unique_rules": 4780,
-    "shared_rules": 200441,
-    "effective_rules": 205221,
+    "raw_rules": 208226,
+    "unique_rules": 4728,
+    "shared_rules": 200853,
+    "effective_rules": 205581,
     "coverage_rate": 98.7,
     "unique_rate": 2.3,
     "rule_categories": {
-      "ads": 200852,
-      "malware": 4304,
+      "ads": 201195,
+      "malware": 4321,
       "phishing": 15,
-      "tracking": 25,
-      "mining": 25
+      "tracking": 26,
+      "mining": 24
     }
   },
   {
     "name": "Phishing URL Blocklist (PhishTank and OpenPhish)",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_30.txt",
-    "raw_rules": 15213,
-    "unique_rules": 2146,
-    "shared_rules": 11878,
-    "effective_rules": 14024,
-    "coverage_rate": 92.2,
-    "unique_rate": 15.3,
+    "raw_rules": 14923,
+    "unique_rules": 1961,
+    "shared_rules": 11808,
+    "effective_rules": 13769,
+    "coverage_rate": 92.3,
+    "unique_rate": 14.2,
     "rule_categories": {
-      "phishing": 10682,
-      "malware": 3342
+      "phishing": 10535,
+      "malware": 3234
     }
   },
   {
@@ -142,28 +142,28 @@
   {
     "name": "Malicious URL Blocklist (URLHaus)",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt",
-    "raw_rules": 2790,
-    "unique_rules": 1206,
-    "shared_rules": 1416,
-    "effective_rules": 2622,
-    "coverage_rate": 94.0,
-    "unique_rate": 46.0,
+    "raw_rules": 2877,
+    "unique_rules": 1250,
+    "shared_rules": 1459,
+    "effective_rules": 2709,
+    "coverage_rate": 94.2,
+    "unique_rate": 46.1,
     "rule_categories": {
-      "malware": 2622
+      "malware": 2709
     }
   },
   {
     "name": "OISD Blocklist Small",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_5.txt",
-    "raw_rules": 69229,
-    "unique_rules": 244,
-    "shared_rules": 68205,
-    "effective_rules": 68449,
+    "raw_rules": 69486,
+    "unique_rules": 260,
+    "shared_rules": 68432,
+    "effective_rules": 68692,
     "coverage_rate": 98.9,
     "unique_rate": 0.4,
     "rule_categories": {
-      "ads": 64650,
-      "malware": 3739,
+      "ads": 64881,
+      "malware": 3751,
       "tracking": 27,
       "mining": 27,
       "phishing": 6
@@ -198,15 +198,15 @@
   {
     "name": "Scam Blocklist by DurableNapkin",
     "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt",
-    "raw_rules": 911,
+    "raw_rules": 907,
     "unique_rules": 4,
-    "shared_rules": 902,
-    "effective_rules": 906,
-    "coverage_rate": 99.5,
+    "shared_rules": 898,
+    "effective_rules": 902,
+    "coverage_rate": 99.4,
     "unique_rate": 0.4,
     "rule_categories": {
-      "phishing": 118,
-      "malware": 788
+      "malware": 785,
+      "phishing": 117
     }
   },
   {
@@ -219,8 +219,8 @@
     "coverage_rate": 86.2,
     "unique_rate": 1.1,
     "rule_categories": {
-      "mining": 214,
-      "malware": 53,
+      "mining": 213,
+      "malware": 54,
       "phishing": 2
     }
   },
