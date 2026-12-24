@@ -1,7 +1,7 @@
 ! Title: Whitelist for Merged Rules (V7)
 ! Description: Allow rules separated from main filter
-! Version: c8aa8e160909
-! Total allow rules: 121
+! Version: 1b5fa3782454
+! Total allow rules: 122
 !
 @@/\.(gif|jpe?g|png|webp)#(\/?.+)?(\/(ad)s?\/|\/ad-)/
 @@||3gppnetwork.org^
@@ -61,6 +61,7 @@
 @@||ftp.bmp.ovh^
 @@||future.biz.weibo.com^
 @@||hash.cymru.com^
+@@||home.arpa^
 @@||homeylocal.com^
 @@||hostkarma.junkemailfilter.com^
 @@||img.ads.tvb.com^

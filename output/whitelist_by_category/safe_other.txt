@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe / 其他)
-! Count: 74
-! Version: bd1e6e0eb99d
+! Count: 75
+! Version: bdab4fa46a59
 @@||3gppnetwork.org^
 @@||acer-connect.com^
 @@||ad-gone.com^
@@ -35,6 +35,7 @@
 @@||fritz.box^
 @@||ftp.bmp.ovh^
 @@||hash.cymru.com^
+@@||home.arpa^
 @@||homeylocal.com^
 @@||hostkarma.junkemailfilter.com^
 @@||img.ads.tvb.com^
