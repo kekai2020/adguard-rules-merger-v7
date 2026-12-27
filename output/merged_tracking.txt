@@ -1,6 +1,6 @@
 ! Title: Merged tracking filter (V7)
 ! Category: tracking
-! Version: 19d8fd886ed8-tracking
+! Version: aa63b0b26442-tracking
 ! Rules: 391
 !
 ||a-ring-fallback.msedge.net^
