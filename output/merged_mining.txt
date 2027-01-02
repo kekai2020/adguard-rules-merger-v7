@@ -1,7 +1,7 @@
 ! Title: Merged mining filter (V7)
 ! Category: mining
-! Version: 47a6cdcec675-mining
-! Rules: 209
+! Version: 3d28ffe6d92c-mining
+! Rules: 208
 !
 ||1q2w3.fun^
 ||2miners.com^
@@ -94,7 +94,6 @@
 ||ghmproperties.com^
 ||goldoffer.online^
 ||gxbrowser.net^
-||hashing.win^
 ||hhb123.tk^
 ||hide.ovh^
 ||hostingcloud.trade^
